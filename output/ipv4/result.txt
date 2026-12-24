@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-23 09:56:23,https://raw.githubusercontent.com/ssili126/tv/main/itvlist.m3u
+2026-12-24 10:28:52,https://raw.githubusercontent.com/ssili126/tv/main/itvlist.m3u
 
 📺央视频道,#genre#
 CCTV-1,https://raw.githubusercontent.com/ssili126/tv/main/itvlist.m3u
